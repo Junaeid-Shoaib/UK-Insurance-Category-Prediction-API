@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.venv/
+myenv/
+.git/
+.gitignore
+**/.DS_Store
+dataset/
+.ipynb_checkpoints/
